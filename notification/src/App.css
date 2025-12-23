@@ -1,0 +1,78 @@
+@import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background-color: #e4e5e7;
+  position: relative;
+  overflow: hidden;
+}
+.toast-container {
+  position: absolute;
+  right: 40px;
+  top: 20px;
+  min-width: 250px;
+}
+.toast {
+  width: 100%;
+  background-color: #000;
+  color: #fff;
+  padding: 5px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  animation: slide 0.8s ease-in;
+  margin-bottom: 10px;
+}
+.toast p {
+  font-size: 14px;
+}
+span {
+  cursor: pointer;
+  font-size: 18px;
+}
+
+@keyframes slide {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0%);
+  }
+}
+
+.button-container {
+  display: flex;
+  gap: 10px;
+}
+button {
+  border: none;
+  outline: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  color: #fff;
+  font-weight: 600;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.success {
+  background-color: #26ff00;
+}
+.info {
+  background-color: #0aedfd;
+}
+.warning {
+  background-color: #fb9905;
+}
+.danger {
+  background-color: #ff0077;
+}
